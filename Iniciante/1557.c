@@ -1,6 +1,7 @@
 /*********
 Problem 1557
     Matriz Quadrada III
+    Gere matrizes quadradas com potencias de 2 em cada linha e coluna, alinhando os valores; encerre com dimensao zero.
 By Renato Freitas
 **********/
 #include <stdio.h>

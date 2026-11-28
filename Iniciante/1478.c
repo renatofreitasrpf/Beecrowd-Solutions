@@ -1,6 +1,7 @@
 /*********
 Problem 1478
     Matriz Quadrada II
+    Gere uma matriz quadrada cujos valores crescem conforme a distancia ate a diagonal principal; encerre com dimensao zero.
 By Renato Freitas
 **********/
 #include <stdio.h>

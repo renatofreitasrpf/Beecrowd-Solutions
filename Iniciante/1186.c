@@ -1,6 +1,7 @@
 /*********
 Problem 1186
     Abaixo da Diagonal Secundária
+    Calcule a soma ou a media dos elementos abaixo da diagonal secundaria de uma matriz 12 por 12.
 By Renato Freitas
 **********/
 #include <stdio.h>

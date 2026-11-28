@@ -1,6 +1,7 @@
 /*********
 Problem 1847
     Bem-vindos e Bem-vindas ao Inverno!
+    Analise a variacao de temperatura em tres dias consecutivos para indicar a tendencia do clima.
 By Renato Freitas
 **********/
 #include <stdio.h>

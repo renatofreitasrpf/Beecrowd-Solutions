@@ -1,6 +1,7 @@
 /*********
 Problem 1541
     Construindo Casas
+    Calcule o lado de um terreno quadrado equivalente a uma area retangular ajustada pelo percentual informado.
 By Renato Freitas
 **********/
 #include <stdio.h>

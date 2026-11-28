@@ -1,6 +1,7 @@
 /*********
 Problem 1589
     Bob Conduite
+    Para cada caso, calcule a soma dos raios das duas circunferencias informados.
 By Renato Freitas
 **********/
 #include <stdio.h>

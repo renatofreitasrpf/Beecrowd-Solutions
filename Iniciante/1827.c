@@ -1,4 +1,9 @@
 1827 - Matriz Quadrada IV
+/*********
+Problem 1827
+    Matriz Quadrada IV
+    Gere uma matriz com regioes de valores definidos pelo centro e pelas diagonais principal e secundaria.
+**********/
 #include <stdio.h>
 
 int main() {

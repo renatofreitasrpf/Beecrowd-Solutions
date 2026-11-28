@@ -1,6 +1,7 @@
 /*********
 Problem 1789
     A Corrida de Lesmas
+    Classifique o nivel da corrida conforme a maior velocidade entre as lesmas.
 By Renato Freitas
 **********/
 #include <stdio.h>

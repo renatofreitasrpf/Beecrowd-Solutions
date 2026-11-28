@@ -1,6 +1,7 @@
 /*********
 Problem 1190
     Área Direita
+    Calcule a soma ou a media da regiao a direita das diagonais de uma matriz 12 por 12.
 By Renato Freitas
 **********/
 #include <stdio.h>

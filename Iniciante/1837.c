@@ -1,6 +1,7 @@
 /*********
 Problem 1837
     Prefácio
+    Calcule o quociente e o resto da divisao euclidiana de dois inteiros, garantindo resto nao negativo.
 By Renato Freitas
 **********/
 #include <stdio.h>

@@ -1,6 +1,7 @@
 /*********
 Problem 1184
     Abaixo da Diagonal Principal
+    Calcule a soma ou a media dos elementos abaixo da diagonal principal de uma matriz 12 por 12.
 By Renato Freitas
 **********/
 #include <stdio.h>

@@ -1,6 +1,7 @@
 /*********
 Problem 1435
     Matriz Quadrada I
+    Gere uma matriz quadrada em camadas concentricas, preenchidas com valores crescentes, ate receber dimensao zero.
 By Renato Freitas
 **********/
 #include <stdio.h>

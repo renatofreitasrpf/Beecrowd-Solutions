@@ -1,6 +1,7 @@
 /*********
 Problem 1858
     A Resposta de Theon
+    Encontre a menor duracao entre os participantes e informe a posicao correspondente.
 By Renato Freitas
 **********/
 #include <stdio.h>

@@ -1,6 +1,7 @@
 /*********
 Problem 1187
     Área Superior
+    Calcule a soma ou a media da regiao superior entre as diagonais de uma matriz 12 por 12.
 By Renato Freitas
 **********/
 #include <stdio.h>
