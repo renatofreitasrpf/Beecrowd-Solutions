@@ -1,6 +1,7 @@
 /*********
 Problem 1188
     Área Inferior
+    Calcule a soma ou a media da regiao inferior entre as diagonais de uma matriz 12 por 12.
 By Renato Freitas
 **********/
 #include <stdio.h>

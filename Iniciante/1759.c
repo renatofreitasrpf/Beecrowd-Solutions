@@ -1,6 +1,7 @@
 /*********
 Problem 1759
     Ho Ho Ho
+    Imprima a saudacao "Ho" N vezes, finalizando com ponto de exclamacao.
 By Renato Freitas
 **********/
 #include <stdio.h>

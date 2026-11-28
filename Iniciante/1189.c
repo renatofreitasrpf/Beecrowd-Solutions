@@ -1,6 +1,7 @@
 /*********
 Problem 1189
     Área Esquerda
+    Calcule a soma ou a media da regiao a esquerda das diagonais de uma matriz 12 por 12.
 By Renato Freitas
 **********/
 #include <stdio.h>

@@ -1,6 +1,7 @@
 /*********
 Problem 1848
     Corvo Contador
+    Converta os sinais de cada sequencia em valores binarios e some-os ate receber o marcador de fim.
 By Renato Freitas
 **********/
 #include <stdio.h>

@@ -1,6 +1,7 @@
 /*********
 Problem 1864
     Nossos Dias Nunca Voltarão
+    Imprima os primeiros N caracteres da frase fixa "LIFE IS NOT A PROBLEM TO BE SOLVED".
 By Renato Freitas
 **********/
 #include <stdio.h>

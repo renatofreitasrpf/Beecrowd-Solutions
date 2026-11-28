@@ -1,6 +1,7 @@
 /*********
 Problem 1534
     Matriz 123
+    Monte uma matriz quadrada com 1 em uma diagonal, 2 na outra e 3 nas demais posicoes.
 By Renato Freitas
 **********/
 #include <stdio.h>

@@ -1,6 +1,7 @@
 /*********
 Problem 1564
     Vai Ter Copa?
+    Para cada valor lido, mostre a mensagem correspondente a zero ou a um valor diferente de zero.
 By Renato Freitas
 **********/
 #include <stdio.h>

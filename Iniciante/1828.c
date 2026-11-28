@@ -1,6 +1,7 @@
 /*********
 Problem 1828
     Bazinga!
+    Determine o vencedor de cada rodada de pedra, papel, tesoura, lagarto e Spock.
 By Renato Freitas
 **********/
 #include <stdio.h>
