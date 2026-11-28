@@ -1,6 +1,7 @@
 /*********
 Problem 2057
     Fuso Horário
+    Calcule a hora local de chegada considerando a hora de partida, a duracao da viagem e o fuso horario.
 By Renato Freitas
 **********/
 #include <stdio.h>

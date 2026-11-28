@@ -1,6 +1,7 @@
 /*********
 Problem 2968
     Hora da Corrida
+    Calcule a distancia acumulada nos marcos de 10% a 90% de uma corrida.
 By Renato Freitas
 **********/
 #include <stdio.h>

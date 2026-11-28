@@ -1,6 +1,7 @@
 /*********
 Problem 1865
     Mjölnir
+    Para cada nome informado, indique Y se for Thor e N caso contrario.
 By Renato Freitas
 **********/
 #include <stdio.h>

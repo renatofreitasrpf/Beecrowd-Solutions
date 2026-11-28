@@ -1,6 +1,7 @@
 /*********
 Problem 2670
     Máquina de Café
+    Calcule o menor percurso total para atender as pessoas distribuidas pelos tres andares.
 By Renato Freitas
 **********/
 #include <stdio.h>

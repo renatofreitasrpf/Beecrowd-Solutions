@@ -1,6 +1,7 @@
 /*********
 Problem 1914
     De Quem é a Vez?
+    Determine qual jogador vence cada rodada de par ou impar pela soma dos numeros escolhidos.
 By Renato Freitas
 **********/
 #include <stdio.h>

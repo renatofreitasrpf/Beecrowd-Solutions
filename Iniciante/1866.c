@@ -1,6 +1,7 @@
 /*********
 Problem 1866
     Conta
+    Para cada inteiro, imprima 0 se for par ou 1 se for impar.
 By Renato Freitas
 **********/
 #include <stdio.h>

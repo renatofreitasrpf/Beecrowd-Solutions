@@ -1,6 +1,7 @@
 /*********
 Problem 3053
     Jogo Dos Copos
+    Acompanhe as trocas entre tres copos e descubra onde fica o copo indicado inicialmente.
 By Renato Freitas
 **********/
 #include <stdio.h>

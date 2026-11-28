@@ -1,6 +1,7 @@
 /*********
 Problem 2963
     Bobo da Corte
+    Verifique se o primeiro candidato tem votos suficientes para nao ser superado por nenhum concorrente.
 By Renato Freitas
 **********/
 #include <stdio.h>
