@@ -1,6 +1,7 @@
 /*********
 Problem 1035
     Teste de Seleção 1
+    Verifique se os quatro inteiros atendem simultaneamente as condicoes especificadas no problema.
 By Renato Freitas
 **********/
 #include <stdio.h>

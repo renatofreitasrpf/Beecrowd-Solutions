@@ -1,6 +1,7 @@
 /*********
 Problem 1009
     Salário com Bônus
+    Calcule o salario total somando o salario fixo e 15% das vendas realizadas.
 By Renato Freitas
 **********/
 #include <stdio.h>

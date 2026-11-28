@@ -1,6 +1,7 @@
 /*********
 Problem 1020
     Idade em Dias
+    Converta uma quantidade de dias em anos, meses e dias, considerando 365 dias por ano e 30 por mes.
 By Renato Freitas
 **********/
 #include <stdio.h>

@@ -1,6 +1,7 @@
 /*********
 Problem 1003
     Soma Simples
+    Leia dois numeros inteiros e mostre a soma como SOMA.
 By Renato Freitas
 **********/
 #include <stdio.h>

@@ -1,6 +1,7 @@
 /*********
 Problem 1036
     Fórmula de Bhaskara
+    Calcule as raizes reais de uma equacao do segundo grau ou informe que nao e possivel calcula-las.
 By Renato Freitas
 **********/
 #include <stdio.h>

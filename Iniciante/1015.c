@@ -1,6 +1,7 @@
 /*********
 Problem 1015
     Distância Entre Dois Pontos
+    Calcule a distancia entre dois pontos em um plano cartesiano.
 By Renato Freitas
 **********/
 #include <stdio.h>

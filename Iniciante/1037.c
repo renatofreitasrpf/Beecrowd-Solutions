@@ -1,6 +1,7 @@
 /*********
 Problem 1037
     Intervalo
+    Identifique em qual dos intervalos definidos de 0 a 100 esta localizado o valor informado.
 By Renato Freitas
 **********/
 #include <stdio.h>

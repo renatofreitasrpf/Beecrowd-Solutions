@@ -1,6 +1,7 @@
 /*********
 Problem 1002
     Área do Círculo
+    Calcule a area de um circulo a partir do raio, usando pi = 3.14159.
 By Renato Freitas
 **********/
 #include <stdio.h>

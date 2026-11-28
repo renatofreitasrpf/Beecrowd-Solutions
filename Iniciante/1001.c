@@ -1,6 +1,7 @@
 /*********
 Problem 1001
     Extremamente Básico
+    Leia dois numeros inteiros e mostre a soma deles como X.
 By Renato Freitas
 **********/ 
 int main() {

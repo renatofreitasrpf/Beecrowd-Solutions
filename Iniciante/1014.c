@@ -1,6 +1,7 @@
 /*********
 Problem 1014
     Consumo
+    Calcule o consumo medio de combustivel em km/l a partir da distancia e dos litros gastos.
 By Renato Freitas
 **********/
 #include <stdio.h>

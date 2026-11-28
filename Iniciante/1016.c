@@ -1,6 +1,7 @@
 /*********
 Problem 1016
     Distância
+    Calcule em minutos o tempo para que dois carros atinjam a distancia informada entre eles.
 By Renato Freitas
 **********/
 #include <stdio.h>

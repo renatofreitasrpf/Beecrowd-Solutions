@@ -1,6 +1,7 @@
 /*********
 Problem 1010
     Cálculo Simples
+    Calcule o valor a pagar por duas pecas, usando a quantidade e o preco unitario de cada uma.
 By Renato Freitas
 **********/
 #include <stdio.h>
