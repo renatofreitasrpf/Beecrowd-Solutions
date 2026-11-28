@@ -1,6 +1,7 @@
 /*********
 Problem 1073
     Quadrado de Pares
+    Mostre o quadrado de cada numero par de 2 ate o inteiro informado.
 By Renato Freitas
 **********/
 #include <stdio.h>

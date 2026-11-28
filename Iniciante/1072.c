@@ -1,6 +1,7 @@
 /*********
 Problem 1072
     Intervalo 2
+    Conte quantos valores estao dentro do intervalo fechado de 10 a 20 e quantos estao fora dele.
 By Renato Freitas
 **********/
 #include <stdio.h>

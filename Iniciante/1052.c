@@ -1,6 +1,7 @@
 /*********
 Problem 1052
     Mês
+    Leia o numero de um mes e mostre seu nome em ingles.
 By Renato Freitas
 **********/
 #include <stdio.h>

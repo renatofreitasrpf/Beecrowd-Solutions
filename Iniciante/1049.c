@@ -1,6 +1,7 @@
 /*********
 Problem 1049
     Animal
+    Identifique o animal a partir de tres caracteristicas da classificacao biologica.
 By Renato Freitas
 **********/
 #include <stdio.h>

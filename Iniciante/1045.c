@@ -1,6 +1,7 @@
 /*********
 Problem 1045
     Tipos de Triângulos
+    Classifique os lados informados quanto a existencia, aos angulos e aos lados do triangulo.
 By Renato Freitas
 **********/
 #include <stdio.h>

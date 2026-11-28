@@ -1,6 +1,7 @@
 /*********
 Problem 1061
     Tempo de um Evento
+    Calcule a duracao de um evento entre duas datas, em dias, horas, minutos e segundos.
 By Renato Freitas
 **********/
 #include <stdio.h>

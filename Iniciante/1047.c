@@ -1,6 +1,7 @@
 /*********
 Problem 1047
     Tempo de Jogo com Minutos
+    Calcule a duracao de um jogo usando os horarios de inicio e fim, em horas e minutos.
 By Renato Freitas
 **********/
 #include <stdio.h>

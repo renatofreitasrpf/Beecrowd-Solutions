@@ -1,6 +1,7 @@
 /*********
 Problem 1071
     Soma de Impares Consecutivos I
+    Some os numeros impares estritamente entre os dois inteiros informados.
 By Renato Freitas
 **********/
 #include <stdio.h>

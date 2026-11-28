@@ -1,6 +1,7 @@
 /*********
 Problem 1041
     Coordenadas de um Ponto
+    Determine o quadrante, eixo ou origem correspondente as coordenadas informadas.
 By Renato Freitas
 **********/
 #include <stdio.h>

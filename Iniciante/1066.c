@@ -1,6 +1,7 @@
 /*********
 Problem 1066
     Pares, Ímpares, Positivos e Negativos
+    Conte, entre cinco inteiros, os pares, impares, positivos e negativos.
 By Renato Freitas
 **********/
 #include <stdio.h>

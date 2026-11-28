@@ -1,6 +1,7 @@
 /*********
 Problem 1043
     Triângulo
+    Verifique se tres medidas formam um triangulo; calcule o perimetro ou a area do trapezio conforme o caso.
 By Renato Freitas
 **********/
 #include <stdio.h>
