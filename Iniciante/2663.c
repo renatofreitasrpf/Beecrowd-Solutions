@@ -1,6 +1,7 @@
 /*********
 Problem 2663
     Fase
+    Conte quantos competidores avancam, incluindo os empatados com a pontuacao de corte da fase.
 By Renato Freitas
 **********/
 #include <stdio.h>

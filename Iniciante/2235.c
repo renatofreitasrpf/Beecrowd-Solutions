@@ -1,6 +1,7 @@
 /*********
 Problem 2235
     Andando no Tempo
+    Verifique se entre tres inteiros ha dois iguais ou se um deles e a soma dos outros dois.
 By Renato Freitas
 **********/
 #include <stdio.h>

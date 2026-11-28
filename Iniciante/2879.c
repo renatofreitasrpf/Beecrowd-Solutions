@@ -1,6 +1,7 @@
 /*********
 Problem 2879
     Desvendando Monty Hall
+    Conte quantas escolhas de portas sao diferentes da porta 1.
 By Renato Freitas
 **********/
 #include <stdio.h>

@@ -1,6 +1,7 @@
 /*********
 Problem 3170
     Bolinhas de Natal
+    Calcule quantas bolinhas faltam para montar os presentes, considerando duas por presente.
 By Renato Freitas
 **********/
 #include <stdio.h>

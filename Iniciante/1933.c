@@ -1,6 +1,7 @@
 /*********
 Problem 1933
     Tri-du
+    Compare os valores de duas cartas e mostre o maior.
 By Renato Freitas
 **********/
 #include <stdio.h>
