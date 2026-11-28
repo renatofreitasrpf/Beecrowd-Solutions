@@ -1,6 +1,7 @@
 /*********
 Problem 1008
     Salário
+    Leia o numero do funcionario, horas trabalhadas e valor por hora; mostre seu salario.
 By Renato Freitas
 **********/
 #include <stdio.h>

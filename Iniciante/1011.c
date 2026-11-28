@@ -1,6 +1,7 @@
 /*********
 Problem 1011
     Esfera
+    Calcule o volume de uma esfera a partir do raio, usando pi = 3.14159.
 By Renato Freitas
 **********/
 #include <stdio.h>

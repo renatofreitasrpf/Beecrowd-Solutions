@@ -1,6 +1,7 @@
 /*********
 Problem 1018
     Cédulas
+    Decomponha um valor inteiro na menor quantidade de cedulas de 100, 50, 20, 10, 5, 2 e 1 real.
 By Renato Freitas
 **********/
 #include <stdio.h>

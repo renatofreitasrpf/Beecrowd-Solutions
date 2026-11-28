@@ -1,6 +1,7 @@
 /*********
 Problem 1019
     Conversão de Tempo
+    Converta um tempo total em segundos para horas, minutos e segundos.
 By Renato Freitas
 **********/
 #include <stdio.h>

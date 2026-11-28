@@ -1,6 +1,7 @@
 /*********
 Problem 1012
     Área
+    Calcule as areas de um triangulo, circulo, trapezio, quadrado e retangulo a partir de A, B e C.
 By Renato Freitas
 **********/
 #include <stdio.h>

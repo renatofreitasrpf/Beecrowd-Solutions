@@ -1,6 +1,7 @@
 /*********
 Problem 1021
     Notas e Moedas
+    Decomponha um valor monetario na menor quantidade de notas e moedas brasileiras.
 By Renato Freitas
 **********/
 #include <stdio.h>

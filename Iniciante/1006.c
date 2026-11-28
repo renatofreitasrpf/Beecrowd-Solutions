@@ -1,6 +1,7 @@
 /*********
 Problem 1006
     Média 2
+    Calcule a media ponderada de tres notas, com pesos 2, 3 e 5.
 By Renato Freitas
 **********/
 #include <stdio.h>
