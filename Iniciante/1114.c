@@ -1,6 +1,7 @@
 /*********
 Problem 1114
     Senha Fixa
+    Solicite senhas ate receber 2002, informando se cada tentativa e invalida ou permite o acesso.
 By Renato Freitas
 **********/
 #include <stdio.h>

@@ -1,6 +1,7 @@
 /*********
 Problem 1074
     Par ou Ímpar
+    Classifique cada inteiro como par ou impar e como positivo ou negativo; para zero, mostre NULL.
 By Renato Freitas
 **********/
 #include <stdio.h>

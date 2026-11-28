@@ -1,6 +1,7 @@
 /*********
 Problem 1134
     Tipo de Combustível
+    Conte os registros de alcool, gasolina e diesel ate receber o codigo de encerramento 4.
 By Renato Freitas
 **********/
 #include <stdio.h>

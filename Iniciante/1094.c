@@ -1,6 +1,7 @@
 /*********
 Problem 1094
     Experiências
+    Some as cobaias por especie e calcule o percentual de coelhos, ratos e sapos no total.
 By Renato Freitas
 **********/
 #include <stdio.h>

@@ -1,6 +1,7 @@
 /*********
 Problem 1116
     Dividindo X por Y
+    Divida X por Y para cada caso e informe quando a divisao for impossivel por divisor zero.
 By Renato Freitas
 **********/
 #include <stdio.h>

@@ -1,6 +1,7 @@
 /*********
 Problem 1118
     Várias Notas Com Validação
+    Calcule medias de pares de notas validas e pergunte se deve iniciar um novo calculo.
 By Renato Freitas
 **********/
 #include <stdio.h>

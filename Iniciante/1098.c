@@ -1,6 +1,7 @@
 /*********
 Problem 1098
     Sequencia IJ 4
+    Gere os pares I e J do padrao definido, incrementando I de 0 a 2 em passos de 0.2.
 By Renato Freitas
 **********/
 #include <stdio.h>

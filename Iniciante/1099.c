@@ -1,6 +1,7 @@
 /*********
 Problem 1099
     Soma de Ímpares Consecutivos II
+    Para cada par de inteiros, some os numeros impares estritamente entre eles.
 By Renato Freitas
 **********/
 #include <stdio.h>

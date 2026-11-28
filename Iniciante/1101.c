@@ -1,6 +1,7 @@
 /*********
 Problem 1101
     Sequência de Números e Soma
+    Leia pares de inteiros positivos e, para cada par, mostre os valores entre eles e sua soma; encerre ao receber valor nao positivo.
 By Renato Freitas
 **********/
 #include <stdio.h>
