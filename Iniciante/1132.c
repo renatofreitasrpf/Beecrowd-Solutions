@@ -1,6 +1,8 @@
 /*********
 Problem 1132
     Múltiplos de 13
+    Leia dois números inteiros e some todos os valores do intervalo
+    entre eles, inclusive, que não sejam múltiplos de 13.
 By Renato Freitas
 **********/
 #include <stdio.h>
