@@ -1,6 +1,7 @@
 /*********
 Problem 1178
     Preenchimento de Vetor III
+    Preencha 100 posicoes com o valor inicial e suas sucessivas metades.
 By Renato Freitas
 **********/
 #include <stdio.h>

@@ -1,6 +1,7 @@
 /*********
 Problem 1173
     Preenchimento de Vetor I
+    Preencha dez posicoes com o valor inicial e suas duplicacoes sucessivas.
 By Renato Freitas
 **********/
 #include <stdio.h>

@@ -1,6 +1,7 @@
 /*********
 Problem 1149
     Somando Inteiros Consecutivos
+    Some N inteiros consecutivos a partir de A, lendo N como o primeiro valor positivo informado apos A.
 By Renato Freitas
 **********/
 #include <stdio.h>

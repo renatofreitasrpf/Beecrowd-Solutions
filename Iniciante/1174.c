@@ -1,6 +1,7 @@
 /*********
 Problem 1174
     Seleçao em Vetor I
+    Leia 100 valores e mostre aqueles que forem menores ou iguais a 10, com suas posicoes.
 By Renato Freitas
 **********/
 #include <stdio.h>

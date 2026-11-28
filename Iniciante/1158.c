@@ -1,6 +1,7 @@
 /*********
 Problem 1158
     Soma de Ímpares Consecutivos III
+    Para cada par de inteiros, some a quantidade indicada de numeros impares consecutivos a partir do primeiro.
 By Renato Freitas
 **********/
 #include <stdio.h>

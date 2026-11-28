@@ -1,6 +1,7 @@
 /*********
 Problem 1175
     Troca em Vetor I
+    Leia 20 inteiros e imprima-os na ordem inversa.
 By Renato Freitas
 **********/
 #include <stdio.h>

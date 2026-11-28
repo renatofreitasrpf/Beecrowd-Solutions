@@ -1,6 +1,7 @@
 /*********
 Problem 1180
     Menor e Posição
+    Encontre o menor valor de um vetor e informe sua primeira posicao.
 By Renato Freitas
 **********/
 #include <stdio.h>

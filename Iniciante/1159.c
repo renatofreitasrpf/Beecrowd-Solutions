@@ -1,6 +1,7 @@
 /*********
 Problem 1159
     Soma de Pares Consecutivos
+    Some cinco numeros pares consecutivos a partir do valor informado; encerre ao receber zero.
 By Renato Freitas
 **********/
 #include <stdio.h>

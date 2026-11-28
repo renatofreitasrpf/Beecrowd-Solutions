@@ -1,6 +1,7 @@
 /*********
 Problem 1157
     Divisores I
+    Mostre todos os divisores positivos do inteiro informado.
 By Renato Freitas
 **********/
 #include <stdio.h>

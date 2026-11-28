@@ -1,6 +1,7 @@
 /*********
 Problem 1155
     Sequência S
+    Calcule a soma da serie 1 + 1/2 + 1/3 + ... + 1/100.
 By Renato Freitas
 **********/
 #include <stdio.h>

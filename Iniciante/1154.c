@@ -1,6 +1,7 @@
 /*********
 Problem 1154
     Idades
+    Calcule a media das idades positivas lidas ate receber zero.
 By Renato Freitas
 **********/
 #include <stdio.h>

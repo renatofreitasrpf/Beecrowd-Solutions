@@ -1,6 +1,7 @@
 /*********
 Problem 1176
     Fibonacci em Vetor
+    Para cada indice informado, calcule e mostre o termo correspondente da sequencia de Fibonacci.
 By Renato Freitas
 **********/
 #include <stdio.h>
