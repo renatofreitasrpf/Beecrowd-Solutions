@@ -1,6 +1,7 @@
 /*********
 Problem 1131
     Grenais
+    Registre os placares dos Grenais, contabilize vitorias e empates e informe o resultado geral.
 By Renato Freitas
 **********/
 #include <stdio.h>

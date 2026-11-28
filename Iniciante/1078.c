@@ -1,6 +1,7 @@
 /*********
 Problem 1078
     Tabuada
+    Mostre a tabuada de multiplicacao do inteiro informado, de 1 a 10.
 By Renato Freitas
 **********/
 #include <stdio.h>

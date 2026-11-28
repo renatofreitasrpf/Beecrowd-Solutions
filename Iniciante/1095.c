@@ -1,6 +1,7 @@
 /*********
 Problem 1095
     Sequencia IJ 1
+    Gere a sequencia de pares I e J, iniciando em I=1 e J=60, com I aumentando 3 e J diminuindo 5.
 By Renato Freitas
 **********/
 #include <stdio.h>

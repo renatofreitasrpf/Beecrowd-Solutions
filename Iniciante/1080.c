@@ -1,6 +1,7 @@
 /*********
 Problem 1080
     Maior e Posição
+    Encontre o maior entre 100 inteiros e informe sua posicao na sequencia.
 By Renato Freitas
 **********/
 #include <stdio.h>

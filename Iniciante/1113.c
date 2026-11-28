@@ -1,6 +1,7 @@
 /*********
 Problem 1113
     Crescente e Decrescente
+    Compare pares de inteiros e indique se estao em ordem crescente ou decrescente; encerre quando forem iguais.
 By Renato Freitas
 **********/
 #include <stdio.h>

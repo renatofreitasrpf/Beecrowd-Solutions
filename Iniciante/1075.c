@@ -1,6 +1,7 @@
 /*********
 Problem 1075
     Resto 2
+    Mostre os numeros entre 1 e 10000 cujo resto da divisao pelo inteiro informado e 2.
 By Renato Freitas
 **********/
 #include <stdio.h>

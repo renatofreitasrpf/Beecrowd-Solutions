@@ -1,6 +1,7 @@
 /*********
 Problem 1133
     Resto da Divisão
+    Entre os dois inteiros informados, mostre os valores cujo resto da divisao por 5 e 2 ou 3.
 By Renato Freitas
 **********/
 #include <stdio.h>

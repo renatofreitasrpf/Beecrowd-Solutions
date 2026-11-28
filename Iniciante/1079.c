@@ -1,6 +1,7 @@
 /*********
 Problem 1079
     Médias Ponderadas
+    Calcule a media ponderada de tres notas, usando os pesos 2, 3 e 5, para cada conjunto informado.
 By Renato Freitas
 **********/
 #include <stdio.h>

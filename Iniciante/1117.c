@@ -1,6 +1,7 @@
 /*********
 Problem 1117
     Validação de Nota
+    Leia duas notas validas entre 0 e 10, solicitando novamente valores invalidos, e calcule a media.
 By Renato Freitas
 **********/
 #include <stdio.h>

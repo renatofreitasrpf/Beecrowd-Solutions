@@ -1,6 +1,7 @@
 /*********
 Problem 1142
     PUM
+    Imprima a sequencia de inteiros em grupos de tres, substituindo o quarto valor de cada grupo por PUM.
 By Renato Freitas
 **********/
 #include <stdio.h>
