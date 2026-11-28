@@ -1,6 +1,7 @@
 /*********
 Problem 1065
     Pares entre Cinco Números
+    Conte quantos dos cinco inteiros informados sao pares.
 By Renato Freitas
 **********/
 #include <stdio.h>

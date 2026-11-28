@@ -1,6 +1,7 @@
 /*********
 Problem 1050
     DDD
+    Informe a cidade correspondente ao DDD ou indique que ele nao esta cadastrado.
 By Renato Freitas
 **********/
 #include <stdio.h>

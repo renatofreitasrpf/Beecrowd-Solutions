@@ -1,6 +1,7 @@
 /*********
 Problem 1067
     Números Ímpares
+    Mostre todos os numeros impares de 1 ate o limite inteiro informado.
 By Renato Freitas
 **********/
 #include <stdio.h>

@@ -1,6 +1,7 @@
 /*********
 Problem 1038
     Lanche
+    Calcule o preco total de um pedido a partir do codigo do item e da quantidade.
 By Renato Freitas
 **********/
 #include <stdio.h>

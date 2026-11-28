@@ -1,6 +1,7 @@
 /*********
 Problem 1042
     Sort Simples
+    Mostre tres numeros em ordem crescente e, em seguida, na ordem original.
 By Renato Freitas
 **********/
 #include <stdio.h>

@@ -1,6 +1,7 @@
 /*********
 Problem 1051
     Imposto de Renda
+    Calcule o imposto de renda devido aplicando as aliquotas progressivas as faixas de salario.
 By Renato Freitas
 **********/
 #include <stdio.h>

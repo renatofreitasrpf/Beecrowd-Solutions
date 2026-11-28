@@ -1,6 +1,7 @@
 /*********
 Problem 1046
     Tempo de Jogo
+    Calcule a duracao, em horas, de um jogo que pode terminar no dia seguinte.
 By Renato Freitas
 **********/
 #include <stdio.h>

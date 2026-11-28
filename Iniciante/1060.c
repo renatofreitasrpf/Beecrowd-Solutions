@@ -1,6 +1,7 @@
 /*********
 Problem 1060
     Números Positivos
+    Conte quantos dos seis valores informados sao positivos.
 By Renato Freitas
 **********/
 #include <stdio.h>

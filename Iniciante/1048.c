@@ -1,6 +1,7 @@
 /*********
 Problem 1048
     Aumento de Salário
+    Aplique ao salario o reajuste percentual correspondente a sua faixa e mostre o novo salario e o aumento.
 By Renato Freitas
 **********/
 #include <stdio.h>

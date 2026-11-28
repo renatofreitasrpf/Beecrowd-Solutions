@@ -1,6 +1,7 @@
 /*********
 Problem 1064
     Positivos e Média
+    Conte os valores positivos entre seis numeros e calcule sua media.
 By Renato Freitas
 **********/
 #include <stdio.h>

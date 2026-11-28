@@ -1,6 +1,7 @@
 /*********
 Problem 1040
     Média 3
+    Calcule a media ponderada de quatro notas e determine a situacao do aluno, incluindo a nota de exame quando necessario.
 By Renato Freitas
 **********/
 #include <stdio.h>

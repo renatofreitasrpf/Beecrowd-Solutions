@@ -1,6 +1,7 @@
 /*********
 Problem 1044
     Múltiplos
+    Verifique se um dos dois inteiros informados e multiplo do outro.
 By Renato Freitas
 **********/
 #include <stdio.h>
