@@ -1,6 +1,7 @@
 /*********
 Problem 1165
     Número Primo
+    Determine se cada inteiro informado e primo.
 By Renato Freitas
 **********/
 #include <stdio.h>

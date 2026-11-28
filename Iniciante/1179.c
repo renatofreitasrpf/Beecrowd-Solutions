@@ -1,6 +1,7 @@
 /*********
 Problem 1179
     Preenchimento de Vetor IV
+    Separe 15 inteiros em grupos de pares e impares, imprimindo cada grupo quando acumular cinco valores.
 By Renato Freitas
 **********/
 #include <stdio.h>

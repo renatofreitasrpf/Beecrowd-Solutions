@@ -1,6 +1,7 @@
 /*********
 Problem 1172
     Substituição em Vetor I
+    Leia dez valores e substitua cada valor menor ou igual a zero por 1 antes de imprimi-los.
 By Renato Freitas
 **********/
 #include <stdio.h>

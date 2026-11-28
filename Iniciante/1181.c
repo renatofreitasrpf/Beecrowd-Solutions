@@ -1,6 +1,7 @@
 /*********
 Problem 1181
     Linha na Matriz
+    Calcule a soma ou a media dos valores de uma linha escolhida em uma matriz 12 por 12.
 By Renato Freitas
 **********/#include <stdio.h>
 

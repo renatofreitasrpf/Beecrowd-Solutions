@@ -1,6 +1,7 @@
 /*********
 Problem 1151
     Fibonacci Fácil
+    Mostre os N primeiros termos da sequencia de Fibonacci.
 By Renato Freitas
 **********/
 #include <stdio.h>

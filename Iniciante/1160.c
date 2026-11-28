@@ -1,6 +1,7 @@
 /*********
 Problem 1160
     Crescimento Populacional
+    Para cada caso, estime em quantos anos a populacao menor ultrapassa a maior, usando as taxas anuais informadas.
 By Renato Freitas
 **********/
 #include <stdio.h>

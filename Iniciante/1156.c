@@ -1,6 +1,7 @@
 /*********
 Problem 1156
     Sequência S II
+    Calcule a soma dos 100 termos da serie com numeradores impares e denominadores potencias de 2.
 By Renato Freitas
 **********/
 #include <stdio.h>

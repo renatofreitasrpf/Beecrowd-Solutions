@@ -1,6 +1,7 @@
 /*********
 Problem 1145
     Sequência Lógica 2
+    Imprima os inteiros de 1 a Y em linhas com X valores por linha.
 By Renato Freitas
 **********/
 #include <stdio.h>

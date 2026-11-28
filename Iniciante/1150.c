@@ -1,6 +1,7 @@
 /*********
 Problem 1150
     Ultrapassando Z
+    Conte quantos inteiros consecutivos a partir de X sao necessarios para que a soma ultrapasse Z.
 By Renato Freitas
 **********/
 #include <stdio.h>

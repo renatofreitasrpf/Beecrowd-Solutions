@@ -1,6 +1,7 @@
 /*********
 Problem 1146
     Sequências Crescentes
+    Para cada inteiro recebido, imprima a sequencia de 1 ate esse valor; encerre ao receber zero.
 By Renato Freitas
 **********/
 #include <stdio.h>

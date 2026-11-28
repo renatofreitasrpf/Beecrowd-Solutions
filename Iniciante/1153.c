@@ -1,6 +1,7 @@
 /*********
 Problem 1153
     Fatorial Simples
+    Calcule o fatorial do inteiro positivo informado.
 By Renato Freitas
 **********/
 #include <stdio.h>

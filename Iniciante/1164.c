@@ -1,6 +1,7 @@
 /*********
 Problem 1164
     Número Perfeito
+    Verifique se cada inteiro e igual a soma de seus divisores positivos proprios.
 By Renato Freitas
 **********/
 #include <stdio.h>
