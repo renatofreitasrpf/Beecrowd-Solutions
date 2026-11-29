@@ -13,7 +13,10 @@ int main() {
     int cont = 0, sum = 0;
 
     while (cont != 3) {
-        gets(str);
+        if (fgets(str, sizeof(str), stdin) == NULL) {
+            return 0;
+        }
+        str[strcspn(str, "\n")] = '\0';
         if (strcmp(str, "caw caw") == 0) {
             printf("%d\n", sum);
             sum = 0;

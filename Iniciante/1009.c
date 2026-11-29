@@ -11,9 +11,13 @@ int main() {
     double n1, n2, salario;
     char nome[100];
     
-    gets (nome);
+    if (fgets(nome, sizeof(nome), stdin) == NULL) {
+        return 0;
+    }
     
-    scanf("%lf %lf", &n1, &n2);
+    if (scanf("%lf %lf", &n1, &n2) != 2) {
+        return 0;
+    }
     
     salario = n1+(0.15*n2);
     

@@ -5,15 +5,16 @@ Problem 1049
 By Renato Freitas
 **********/
 #include <stdio.h>
-#include <string.h>
 
 int main()
 {
     char a[20], b[20], c[20];
     
-    gets(a);
-    gets(b);
-    gets(c);
+    if (fgets(a, sizeof(a), stdin) == NULL ||
+        fgets(b, sizeof(b), stdin) == NULL ||
+        fgets(c, sizeof(c), stdin) == NULL) {
+        return 0;
+    }
     
     char d = a[0];
     char e = b[0];
