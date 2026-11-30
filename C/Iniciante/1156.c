@@ -8,15 +8,16 @@ By Renato Freitas
 
 int main() {
 
-    float i, sum = 0, a = 1, b = 1;
+    double sum = 0;
+    double numerador = 1, denominador = 1;
 
-    for(i = 1; i <= 100; i++){
-        sum += a/b;
-        a += 2;
-        b = b*2;
+    for (int i = 0; i < 100; i++) {
+        sum += numerador / denominador;
+        numerador += 2;
+        denominador *= 2;
     }
 
-    printf("%.2f\n", sum);
+    printf("%.2lf\n", sum);
 
     return 0;
 }

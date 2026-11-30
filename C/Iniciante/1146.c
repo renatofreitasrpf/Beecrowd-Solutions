@@ -8,16 +8,17 @@ By Renato Freitas
 
 int main() {
 
-    int a=1, i;
+    int a;
 
-    while (a != 0) {
-        scanf("%d", &a);
-        for(i = 1; i <= a; i++){
-            if(i < a){
+    while (scanf("%d", &a) == 1 && a != 0) {
+        for (int i = 1; i <= a; i++) {
+            if (i < a) {
                 printf("%d ", i);
-            } else{
+            } else {
                 printf("%d\n", i);
             }
         }
     }
+
+    return 0;
 }

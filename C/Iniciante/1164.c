@@ -8,28 +8,31 @@ By Renato Freitas
 
 int main() {
 
-    int n, i;
+    int n;
 
     scanf("%d", &n);
 
-    if (n >= 1 && n <= 20) {
-        for(i = 0; i < n; i++){
-            int x, j, sum = 0;
-            scanf("%d", &x);
+    for (int i = 0; i < n; i++) {
+        int x;
+        long long sum = 0;
+        scanf("%d", &x);
 
-            for(j = 1; j <= x / j; j++){
-                if(x%j == 0){
+        for (int j = 1; j <= x / j; j++) {
+            if (x % j == 0) {
+                if (j != x) {
                     sum += j;
-                    if (j != 1 && j != x / j) {
-                        sum += x / j;
-                    }
+                }
+                int divisor = x / j;
+                if (divisor != j && divisor != x) {
+                    sum += divisor;
                 }
             }
-            if(sum == x){
-                printf("%d eh perfeito\n", x);
-            } else {
-                printf("%d nao eh perfeito\n", x);
-            }
+        }
+
+        if (sum == x) {
+            printf("%d eh perfeito\n", x);
+        } else {
+            printf("%d nao eh perfeito\n", x);
         }
     }
     return 0;

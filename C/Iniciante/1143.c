@@ -8,22 +8,14 @@ By Renato Freitas
 
 int main(){
 
-    int n, i, j;
+    int n;
 
     if (scanf("%d", &n) != 1) {
         return 0;
     }
 
-    if(n > 1 && n < 1000){
-        for(i = 1; i < n+1; i++){
-            for(j = 1; j < 4; j++) {
-                if(j < 3){
-                    printf("%d ", j == 1 ? i : i * i);
-                } else{
-                    printf("%d\n", i * i * i);
-                }
-            }
-        }
+    for (int i = 1; i <= n; i++) {
+        printf("%d %d %d\n", i, i * i, i * i * i);
     }
 
     return 0;

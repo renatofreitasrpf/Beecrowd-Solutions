@@ -8,13 +8,13 @@ By Renato Freitas
 
 int main() {
 
-    float i, sum = 0;
+    double sum = 0;
 
-    for(i = 1; i <= 100; i++){
-        sum += 1/i;
+    for (int i = 1; i <= 100; i++) {
+        sum += 1.0 / i;
     }
 
-    printf("%.2f\n", sum);
+    printf("%.2lf\n", sum);
 
     return 0;
 }

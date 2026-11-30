@@ -8,32 +8,27 @@ By Renato Freitas
 
 int main() {
 
-    int i, j, cont = 0;
-    char str[1];
-    float m[12][12], sum = 0;
+    int quantidade = 0;
+    char operacao;
+    double valor, soma = 0;
 
-    scanf(" %c", &str);
+    scanf(" %c", &operacao);
 
-    for (i = 0; i < 12; ++i) {
-        for (j = 0; j < 12; ++j) {
-            scanf("%f", &m[i][j]);
-        }
-    }
-
-    for (i = 0; i < 12; ++i) {
-        for (j = 0; j < 12; ++j) {
-            if(j < i){
-                sum = sum + m[i][j];
-                cont++;
+    for (int i = 0; i < 12; i++) {
+        for (int j = 0; j < 12; j++) {
+            scanf("%lf", &valor);
+            if (j < i) {
+                soma += valor;
+                quantidade++;
             }
         }
     }
 
-    if(str[0] == 'M'){
-        sum = sum/cont;
+    if (operacao == 'M') {
+        soma /= quantidade;
     }
 
-    printf("%.1f\n", sum);
+    printf("%.1lf\n", soma);
 
     return 0;
 }

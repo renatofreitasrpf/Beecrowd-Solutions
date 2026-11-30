@@ -8,31 +8,19 @@ By Renato Freitas
 
 int main() {
 
-    int n, i, j;
+    int n, menor, pos = 0;
     scanf("%d", &n);
 
-    int aux, x[n], y[n];
-
-    for (i = 0; i < n; i++) {
-        scanf("%d", &x[i]);
-        y[i] = x[i];
-    }
-
-    for (j = 0; j < n; j++) {
-        for (i = 0; i < n - 1; i++) {
-            if (y[i] > y[i + 1]) {
-                aux = y[i];
-                y[i] = y[i + 1];
-                y[i + 1] = y[i];
-            }
+    scanf("%d", &menor);
+    for (int i = 1; i < n; i++) {
+        int valor;
+        scanf("%d", &valor);
+        if (valor < menor) {
+            menor = valor;
+            pos = i;
         }
     }
-    printf("Menor valor: %d\n", y[0]);
 
-    for (i = 0; i < n; i++) {
-        if(y[0] == x[i]){
-            printf("Posicao: %d\n", i);
-            return 0;
-        }
-    }
+    printf("Menor valor: %d\nPosicao: %d\n", menor, pos);
+    return 0;
 }

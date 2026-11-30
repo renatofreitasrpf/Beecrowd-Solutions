@@ -8,21 +8,17 @@ By Renato Freitas
 
 int main() {
 
-    int a, b, i, j=0;
+    int x, y;
 
-    scanf("%d %d", &a, &b);
+    scanf("%d %d", &x, &y);
 
-    if (a > 1 && a < 20 && b > a && b < 100000) {
-
-        for (i = 1; i <= b; i++) {
-            j++;
-            if(j < a){
-                printf("%d ", i);
-            } else{
-                printf("%d\n", i);
-                j = 0;
-            }
-
+    for (int i = 1; i <= y; i++) {
+        if (i % x == 0 || i == y) {
+            printf("%d\n", i);
+        } else {
+            printf("%d ", i);
         }
     }
+
+    return 0;
 }

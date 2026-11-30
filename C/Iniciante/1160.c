@@ -8,15 +8,18 @@ By Renato Freitas
 
 int main() {
 
-    int t, pa, pb, cont = 0, i;
+    int t;
+    long long pa, pb;
+    int cont;
     double g1, g2;
 
     scanf("%d", &t);
-    for (i = 0; i < t; i++) {
-        scanf("%d %d %lf %lf", &pa, &pb, &g1, &g2);
+    for (int i = 0; i < t; i++) {
+        scanf("%lld %lld %lf %lf", &pa, &pb, &g1, &g2);
+        cont = 0;
         while (pa <= pb && cont < 101) {
-            pa += (int) ((pa * g1) / 100);
-            pb += (int) ((pb * g2) / 100);
+            pa += (long long)(pa * g1 / 100);
+            pb += (long long)(pb * g2 / 100);
             cont++;
         }
         if (cont <= 100) {
@@ -24,7 +27,6 @@ int main() {
         } else {
             printf("Mais de 1 seculo.\n");
         }
-        cont = 0;
     }
     return 0;
 }

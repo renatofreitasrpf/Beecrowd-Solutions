@@ -8,14 +8,14 @@ By Renato Freitas
 
 int main() {
 
-    int x[10], i;
+    int x;
 
-    for (i = 0; i < 10; i++) {
-        scanf("%d", &x[i]);
-        if (x[i] <= 0) {
-            x[i] = 1;
+    for (int i = 0; i < 10; i++) {
+        scanf("%d", &x);
+        if (x <= 0) {
+            x = 1;
         }
-        printf("X[%d] = %d\n", i, x[i]);
+        printf("X[%d] = %d\n", i, x);
     }
     return 0;
 }

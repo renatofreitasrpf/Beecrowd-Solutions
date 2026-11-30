@@ -19,7 +19,7 @@ int main() {
         soma += x;
         x++;
         nmr++;
-    } while (soma < z);
+    } while (soma <= z);
 
     printf("%d\n", nmr);
 

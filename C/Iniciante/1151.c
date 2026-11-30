@@ -8,34 +8,20 @@ By Renato Freitas
 
 int main() {
 
-    int n, i, a = 0, b = 1, c;
+    int n, anterior = 0, atual = 1;
 
     scanf("%d", &n);
 
-
-    switch (n) {
-        case 1:
-            printf("0\n");
-            break;
-        case 2:
-            printf("0 1\n");
-            break;
-        default:
-            printf("0 1 ");
-            n = n-2;
-            for(i = 0; i < n; i ++){
-                c = a + b;
-
-                if (i != n - 1) {
-                    printf("%d ", c);
-                } else {
-                    printf("%d\n", c);
-                }
-
-                a = b;
-                b = c;
-            }
-            break;
+    for (int i = 0; i < n; i++) {
+        if (i > 0) {
+            printf(" ");
+        }
+        printf("%d", anterior);
+        int proximo = anterior + atual;
+        anterior = atual;
+        atual = proximo;
     }
+
+    printf("\n");
     return 0;
 }

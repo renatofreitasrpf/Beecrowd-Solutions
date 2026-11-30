@@ -8,29 +8,26 @@ By Renato Freitas
 
 int main() {
 
-    int n, i;
+    int n;
 
     scanf("%d", &n);
 
-    if (n >= 1 && n <= 100) {
-        for(i = 0; i < n; i++){
-            int x, j, cont = 0;
-            scanf("%d", &x);
+    for (int i = 0; i < n; i++) {
+        int x, primo = 1;
+        scanf("%d", &x);
 
-            if (x >= 2) {
-                for(j = 2; j <= x / j; j++){
-                    if(x % j == 0){
-                        cont++;
-                        break;
-                    }
+        if (x < 2) {
+            primo = 0;
+        } else {
+            for (int j = 2; j <= x / j; j++) {
+                if (x % j == 0) {
+                    primo = 0;
+                    break;
                 }
             }
-            if(x >= 2 && cont == 0){
-                printf("%d eh primo\n", x);
-            } else {
-                printf("%d nao eh primo\n", x);
-            }
         }
+
+        printf("%d %s\n", x, primo ? "eh primo" : "nao eh primo");
     }
     return 0;
 }

@@ -8,22 +8,17 @@ By Renato Freitas
 
 int main() {
 
-    int n, i;
+    int n;
     scanf("%d", &n);
 
-    int x[n], y[n];
-
-    for(i = 0; i < n; i++){
-        scanf("%d %d", &x[i], &y[i]);
-    }
-    
-
-    for(i = 0; i < n; i++){
-        if(x[i]%2 == 0){
-            x[i]++;
+    for (int i = 0; i < n; i++) {
+        int x, quantidade;
+        scanf("%d %d", &x, &quantidade);
+        if (x % 2 == 0) {
+            x++;
         }
-        x[i] = (y[i]*(y[i]-1) )+ x[i]*y[i];
-        printf("%d\n", x[i]);
+        long long soma = (long long)quantidade * (x + quantidade - 1);
+        printf("%lld\n", soma);
     }
     return 0;
 }

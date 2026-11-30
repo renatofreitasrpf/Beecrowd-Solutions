@@ -8,18 +8,12 @@ By Renato Freitas
 
 int main()
 {
-    int n, i, j;
+    int n;
     
     scanf("%d", &n);
     
-    for(i = 0; i < 1000;){
-        for(j = 0; j < n; j++){
-            printf("N[%d] = %d\n", i, j);
-            if(i == 999){
-                return 0;
-            }
-            i++;
-        }
+    for (int i = 0; i < 1000; i++) {
+        printf("N[%d] = %d\n", i, i % n);
     }
     return 0;
 }

@@ -3,32 +3,32 @@ Problem 1181
     Linha na Matriz
     Calcule a soma ou a media dos valores de uma linha escolhida em uma matriz 12 por 12.
 By Renato Freitas
-**********/#include <stdio.h>
+**********/
+#include <stdio.h>
 
 int main() {
 
-    int i, j, l;
-    char str[1];
-    float m[12][12], sum = 0;
+    int linha;
+    char operacao;
+    double valor, soma = 0;
 
-    scanf("%d", &l);
+    scanf("%d", &linha);
+    scanf(" %c", &operacao);
 
-    scanf(" %c", &str);
-
-    for (i = 0; i < 12; ++i) {
-        for (j = 0; j < 12; ++j) {
-            scanf("%f", &m[i][j]);
+    for (int i = 0; i < 12; i++) {
+        for (int j = 0; j < 12; j++) {
+            scanf("%lf", &valor);
+            if (i == linha) {
+                soma += valor;
+            }
         }
     }
 
-    for (j = 0; j < 12; ++j) {
-        sum = sum + m[l][j];
-    }
-    if(str[0] == 'M'){
-        sum = sum/12;
+    if (operacao == 'M') {
+        soma /= 12;
     }
 
-    printf("%.1f\n", sum);
+    printf("%.1lf\n", soma);
 
     return 0;
 }

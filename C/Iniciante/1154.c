@@ -8,18 +8,15 @@ By Renato Freitas
 
 int main() {
 
-    int a, n = -1;
-    float sum = 0;
+    int a, n = 0;
+    double sum = 0;
 
-    do{
-        scanf("%d", &a);
+    while (scanf("%d", &a) == 1 && a > 0) {
         sum += a;
         n++;
-    } while (a > 0);
+    }
 
-    sum = (sum-a)/n;
-
-    printf("%.2f\n", sum);
+    printf("%.2lf\n", sum/n);
 
     return 0;
 }

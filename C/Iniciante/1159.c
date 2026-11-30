@@ -8,21 +8,15 @@ By Renato Freitas
 
 int main() {
 
-    int a, i, sum;
+    int a;
 
-    for(i = 0; i > -1; i++){
-        scanf("%d", &a);
-        if(a == 0){
-            return 0;
-        }
-        if(a%2 != 0){
+    while (scanf("%d", &a) == 1 && a != 0) {
+        if (a % 2 != 0) {
             a++;
         }
-        sum = 0;
-        for(i = 0; i < 5; i++){
-               sum += a;
-               a = a+2;
-        }
-        printf("%d\n", sum);
+        int soma = 5 * a + 20;
+        printf("%d\n", soma);
     }
+
+    return 0;
 }
