@@ -36,8 +36,8 @@ int main() {
     printf("Total de coelhos: %d\n", nC);
     printf("Total de ratos: %d\n", nR);
     printf("Total de sapos: %d\n", nS);
-    printf("Percentual de coelhos: %.2f %\n", pC);
-    printf("Percentual de ratos: %.2f %\n", pR);
-    printf("Percentual de sapos: %.2f %\n", pS);
+    printf("Percentual de coelhos: %.2f %%\n", pC);
+    printf("Percentual de ratos: %.2f %%\n", pR);
+    printf("Percentual de sapos: %.2f %%\n", pS);
     return 0;
 }

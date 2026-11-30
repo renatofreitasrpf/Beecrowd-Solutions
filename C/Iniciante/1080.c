@@ -8,19 +8,14 @@ By Renato Freitas
 #define TAM 100
 int main() {
  
-    int a[TAM], i, j, maior, pos;
-    
-    for(i = 0; i < TAM; i++){
-        scanf("%d", &a[i]);
-    }
-    maior = a[0];
+    int valor, maior, pos = 1;
 
-    for(j=0; j < TAM; j++){
-        for(i = 0; i < TAM; i++){
-            if(maior < a[i]){
-                maior = a[i];
-                pos = i+1;
-            }
+    scanf("%d", &maior);
+    for (int i = 2; i <= TAM; i++) {
+        scanf("%d", &valor);
+        if (valor > maior) {
+            maior = valor;
+            pos = i;
         }
     }
     

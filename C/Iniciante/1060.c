@@ -8,15 +8,12 @@ By Renato Freitas
 
 int main() {
  
-    int i, t=0;
-    float a[6];
-    
-    for(i = 0; i < 6; i++){
-        scanf("%f", &a[i]);
-    }
-    
-    for(i = 0; i < 6; i++){
-        if(a[i] > 0){
+    int t = 0;
+    double valor;
+
+    for (int i = 0; i < 6; i++) {
+        scanf("%lf", &valor);
+        if (valor > 0) {
             t++;
         }
     }

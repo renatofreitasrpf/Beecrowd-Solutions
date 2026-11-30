@@ -8,23 +8,16 @@ By Renato Freitas
  
 int main() {
  
-    int a, b, i;
-    int soma = 0;
+    int a, b, menor, maior, soma = 0;
     
     scanf("%d %d", &a, &b);
-    
-    if(a>b){
-        for(i = b+1; i < a; i++){
-            if(i%2 == 1 || i%2 == -1){
-                soma = soma + i;
-            }
-        }    
-    }else{
-        for(i = a+1; i < b; i++){
-            if(i%2 == 1 || i%2 == -1){
-                soma = soma + i;
-            }
-        } 
+
+    menor = (a < b) ? a : b;
+    maior = (a > b) ? a : b;
+    for (int i = menor + 1; i < maior; i++) {
+        if (i % 2 != 0) {
+            soma += i;
+        }
     }
     
     printf("%d\n", soma);

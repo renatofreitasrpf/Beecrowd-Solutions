@@ -8,17 +8,12 @@ By Renato Freitas
  
 int main() {
  
-    int a, i;
+    int a;
     
     scanf("%d", &a);
     
-    if(a > 5 && a < 2000){
-     
-        for(i = 2; i <= a; i++){
-            if(i%2 == 0){
-                printf("%d^2 = %d\n", i, i*i);        
-            }
-        }
+    for (int i = 2; i <= a; i += 2) {
+        printf("%d^2 = %d\n", i, i*i);
     }
     
     return 0;

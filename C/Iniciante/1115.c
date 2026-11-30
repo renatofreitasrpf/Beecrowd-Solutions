@@ -8,24 +8,19 @@ By Renato Freitas
 
 int main() {
 
-    int x[100], y[100], cont = -1;
+    int x, y;
 
-
-
-    do{
-        cont++;
-        scanf("%d %d", &x[cont], &y[cont]);
-        if(x[cont] > 0 && y[cont] > 0){
+    while (scanf("%d %d", &x, &y) == 2 && x != 0 && y != 0) {
+        if (x > 0 && y > 0) {
             printf("primeiro\n");
-        } else if(x[cont] < 0 && y[cont] > 0){
+        } else if (x < 0 && y > 0) {
             printf("segundo\n");
-        } else if(x[cont] < 0 && y[cont] < 0){
+        } else if (x < 0 && y < 0) {
             printf("terceiro\n");
-        } else if(x[cont] > 0 && y[cont] < 0) {
+        } else {
             printf("quarto\n");
         }
-    }while(x[cont] != 0 && y[cont] != 0);
-
+    }
 
     return 0;
 }

@@ -5,29 +5,25 @@ Problem 1051
 By Renato Freitas
 **********/
 #include <stdio.h>
-#include <string.h>
 
 int main()
 {
-    
-    float a, valor;
-    
-    scanf("%f", &a);
-    
-    if(a >= 0){
-        if(a >= 0 && a<=2000){
-            printf("Isento\n");            
-        } else if(a >= 2000.01 && a<=3000){
-            valor = (a-2000)*0.08;
-            printf("R$ %.2f\n", valor);
-        } else if(a >= 3000.01 && a<=4500){
-            valor = 1000*0.08 + (a-3000)*0.18;
-            printf("R$ %.2f\n", valor);
-        } else if(a > 4500){
-            valor = 1000*0.08+1500*0.18+ (a-4500)*0.28;
-            printf("R$ %.2f\n", valor);
-        }
+    double salario, imposto;
+
+    scanf("%lf", &salario);
+
+    if (salario <= 2000) {
+        printf("Isento\n");
+    } else {
+        if (salario <= 3000)
+            imposto = (salario - 2000) * 0.08;
+        else if (salario <= 4500)
+            imposto = 1000 * 0.08 + (salario - 3000) * 0.18;
+        else
+            imposto = 1000 * 0.08 + 1500 * 0.18 + (salario - 4500) * 0.28;
+
+        printf("R$ %.2lf\n", imposto);
     }
-    
+
     return 0;
 }

@@ -8,25 +8,19 @@ By Renato Freitas
 
 int main() {
     
-    float a[6], b[6], total=0;
-    int i, cont = 0;
-    
-    for(i = 0; i < 6; i++){
-        scanf("%f", &a[i]);
-    }
-    
-    for(i = 0; i < 6; i++){
-        if(a[i] > 0){
-            b[cont] = a[i];
+    double valor, total = 0;
+    int cont = 0;
+
+    for (int i = 0; i < 6; i++) {
+        scanf("%lf", &valor);
+        if (valor > 0) {
+            total += valor;
             cont++;
         }
     }
-    for(i = cont; i >= 0; i--){
-        total = total + b[i];
-    }
-    
+
     printf("%d valores positivos\n", cont);
-    printf("%.1f\n", total/cont);
+    printf("%.1lf\n", total/cont);
     
    
     return 0;

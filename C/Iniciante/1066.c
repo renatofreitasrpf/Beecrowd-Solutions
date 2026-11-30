@@ -8,24 +8,18 @@ By Renato Freitas
 
 int main() {
     
-    int a[5], i, contp=0, conti=0, contpos=0, contneg=0;
-    
-    for(i = 0; i < 5; i++){
-        scanf("%d", &a[i]);
-    }
-    for(i = 0; i < 5; i++){
-        if(a[i]%2 == 0){
+    int valor, contp = 0, conti = 0, contpos = 0, contneg = 0;
+
+    for (int i = 0; i < 5; i++) {
+        scanf("%d", &valor);
+        if (valor % 2 == 0) {
             contp++;
-        } else{
+        } else {
             conti++;
         }
-    }
-    for(i = 0; i < 5; i++){
-        if(a[i] > 0){
+        if (valor > 0) {
             contpos++;
-        } else if(a[i] == 0){
-            continue;
-        } else{
+        } else if (valor < 0) {
             contneg++;
         }
     }

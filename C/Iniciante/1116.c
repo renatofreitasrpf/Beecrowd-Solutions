@@ -8,25 +8,16 @@ By Renato Freitas
 
 int main() {
 
-    int a, i;
+    int a;
 
     scanf("%d", &a);
 
-    float x[a], y[a];
-    float resultado[a];
-
-    for (i = 0; i < a; i++) {
-        scanf("%f %f", &x[i], &y[i]);
-        if(y[i] != 0){
-            resultado[i] = x[i]/y[i];
-        }
-    }
-
-
-    for (i = 0; i < a; i++) {
-        if(y[i] != 0) {
-            printf("%.1f\n", resultado[i]);
-        } else{
+    for (int i = 0; i < a; i++) {
+        double x, y;
+        scanf("%lf %lf", &x, &y);
+        if (y != 0) {
+            printf("%.1lf\n", x / y);
+        } else {
             printf("divisao impossivel\n");
         }
     }

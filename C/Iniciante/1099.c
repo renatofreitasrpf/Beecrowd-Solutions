@@ -8,49 +8,28 @@ By Renato Freitas
 
 int main() {
 
-    int a, i, aux, j;
+    int a, inicio, fim;
+    long long soma;
 
     scanf("%d", &a);
 
-    int b[a], c[a], impares[a];
-
-    for (i = 0; i < a; i++) {
-        scanf("%d %d", &b[i], &c[i]);
-    }
-
-    for (i = 0; i < a; i++) {
-        if (b[i] > c[i]) {
-            aux = b[i];
-            b[i] = c[i];
-            c[i] = aux;
+    for (int caso = 0; caso < a; caso++) {
+        scanf("%d %d", &inicio, &fim);
+        if (inicio > fim) {
+            int aux = inicio;
+            inicio = fim;
+            fim = aux;
         }
-    }
 
-    for (i = 0; i < a; i++) {
-        impares[i] = 0;
-        if (b[i] % 2 == 0) {
-            for (j = b[i]; j < c[i]; j++) {
-                if (j % 2 != 0) {
-                    impares[i] = impares[i] + j;
-                } else {
-
-                }
-
-            }
-        } else{
-            for (j = b[i]+1; j < c[i]; j++) {
-                if (j % 2 != 0) {
-                    impares[i] = impares[i] + j;
-                } else {
-
-                }
-
-            }
+        soma = 0;
+        inicio++;
+        if (inicio % 2 == 0) {
+            inicio++;
         }
-    }
-
-    for (i = 0; i < a; i++) {
-        printf("%d\n", impares[i]);
+        for (int valor = inicio; valor < fim; valor += 2) {
+            soma += valor;
+        }
+        printf("%lld\n", soma);
     }
 
     return 0;
