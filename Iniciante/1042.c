@@ -5,28 +5,26 @@ Problem 1042
 By Renato Freitas
 **********/
 #include <stdio.h>
+#include <stdlib.h>
+
+static int comparar(const void *a, const void *b) {
+    int x = *(const int *)a;
+    int y = *(const int *)b;
+    return (x > y) - (x < y);
+}
  
 int main() {
  
-    int a[3], b[3], i ,d;
+    int a[3], b[3], i;
     
-    for(i = 0; i < 3; i++){
-        scanf("%d", &a[i]);
+    for (i = 0; i < 3; i++) {
+        if (scanf("%d", &a[i]) != 1) {
+            return 0;
+        }
         b[i] = a[i];
     }
     
-    //bubble sort
-    for(d = 0; d < 2; d++){
-        for(i = 0; i < 2; i++){
-            if(a[i] < a[i+1]){
-                
-            } else{
-                int aux = a[i];
-                a[i] = a[i+1];
-                a[i+1] = aux;
-            }
-        }
-    }
+    qsort(a, 3, sizeof(a[0]), comparar);
     
     for(i = 0; i < 3; i++){
         printf("%d\n",a[i]);

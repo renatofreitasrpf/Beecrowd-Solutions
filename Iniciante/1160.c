@@ -8,23 +8,28 @@ By Renato Freitas
 
 int main() {
 
-    int t, pa, pb, cont = 0, i;
+    int t, pa, pb, i;
     double g1, g2;
 
-    scanf("%d", &t);
+    if (scanf("%d", &t) != 1) {
+        return 0;
+    }
     for (i = 0; i < t; i++) {
-        scanf("%d %d %lf %lf", &pa, &pb, &g1, &g2);
-        while (pa <= pb && cont < 101) {
+        if (scanf("%d %d %lf %lf", &pa, &pb, &g1, &g2) != 4) {
+            return 0;
+        }
+
+        int anos = 0;
+        while (pa <= pb && anos <= 100) {
             pa += (int) ((pa * g1) / 100);
             pb += (int) ((pb * g2) / 100);
-            cont++;
+            anos++;
         }
-        if (cont <= 100) {
-            printf("%d anos.\n", cont);
+        if (anos <= 100) {
+            printf("%d anos.\n", anos);
         } else {
             printf("Mais de 1 seculo.\n");
         }
-        cont = 0;
     }
     return 0;
 }

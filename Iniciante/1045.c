@@ -5,27 +5,27 @@ Problem 1045
 By Renato Freitas
 **********/
 #include <stdio.h>
+#include <stdlib.h>
+
+static int comparar(const void *a, const void *b) {
+    double x = *(const double *)a;
+    double y = *(const double *)b;
+    return (x < y) - (x > y);
+}
  
 int main() {
     
-    int i, d;
-    double a[3], aux;
+    int i;
+    double a[3];
     
     for(i = 0; i < 3; i++){
-        scanf("%lf", &a[i]);
+        if (scanf("%lf", &a[i]) != 1) {
+            return 0;
+        }
     }
     
     if(a[0] > 0 && a[1] > 0 && a[2] > 0){
-        
-        for(d = 0; d < 3; d++){
-            for(i = 0; i < 2; i++){
-                if(a[i] < a[i+1]){
-                    aux = a[i];
-                    a[i] = a[i+1];
-                    a[i+1] = aux;
-                }
-            }
-        }
+        qsort(a, 3, sizeof(a[0]), comparar);
         
         if(a[0] >= a[1] + a[2]){
             printf("NAO FORMA TRIANGULO\n");

@@ -7,16 +7,11 @@ By Renato Freitas
 #include <stdio.h>
  
 int main() {
-    
-    int i, j, a = 1,b = 7;
-    
-    for(i = 0; a != 11; i++){
-        for(j = 0; j < 3; j++){
-            printf("I=%d J=%d\n", a, b);
-            b = b - 1;
+
+    for (int i = 1; i <= 9; i += 2) {
+        for (int j = 7; j >= 5; j--) {
+            printf("I=%d J=%d\n", i, j);
         }
-        b = 7;
-        a = a + 2;
     }
     
     

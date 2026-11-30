@@ -8,23 +8,22 @@ By Renato Freitas
  
 int main() {
  
-    int a[3], i, j, aux;
+    int a[3], maior, i;
     
     for(i = 0; i < 3 ; i ++){
-        scanf("%d", &a[i]);
+        if (scanf("%d", &a[i]) != 1) {
+            return 0;
+        }
     }
     
-    for(j = 0; j < 3 ; j ++){
-        for(i = 0; i < 2 ; i ++){
-            if(a[i] < a[i+1]){
-                aux = a[i];
-                a[i] = a[i+1];
-                a[i+1] = a[i];
-            }
-        }    
+    maior = a[0];
+    for (i = 1; i < 3; i++) {
+        if (a[i] > maior) {
+            maior = a[i];
+        }
     }
     
-    printf("%d eh o maior\n", a[0]);
+    printf("%d eh o maior\n", maior);
  
     return 0;
 }
