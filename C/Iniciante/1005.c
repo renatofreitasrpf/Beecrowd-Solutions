@@ -8,11 +8,11 @@ By Renato Freitas
  
 int main() {
  
-    float a,b;
+    double a,b;
     
-    scanf("%f %f", &a, &b);
+    scanf("%lf %lf", &a, &b);
     
-    printf("MEDIA = %.5f\n", ((a*3.5)+(b*7.5))/11);
+    printf("MEDIA = %.5lf\n", ((a*3.5)+(b*7.5))/11);
     
     return 0;
 }

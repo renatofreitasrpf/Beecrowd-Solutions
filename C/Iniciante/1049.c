@@ -5,73 +5,25 @@ Problem 1049
 By Renato Freitas
 **********/
 #include <stdio.h>
+#include <string.h>
 
 int main()
 {
-    char a[20], b[20], c[20];
-    
-    if (fgets(a, sizeof(a), stdin) == NULL ||
-        fgets(b, sizeof(b), stdin) == NULL ||
-        fgets(c, sizeof(c), stdin) == NULL) {
-        return 0;
+    char classe[20], tipo[20], alimentacao[20];
+
+    scanf("%s %s %s", classe, tipo, alimentacao);
+
+    if (strcmp(classe, "vertebrado") == 0) {
+        if (strcmp(tipo, "ave") == 0)
+            printf(strcmp(alimentacao, "carnivoro") == 0 ? "aguia\n" : "pomba\n");
+        else
+            printf(strcmp(alimentacao, "onivoro") == 0 ? "homem\n" : "vaca\n");
+    } else if (strcmp(classe, "invertebrado") == 0) {
+        if (strcmp(tipo, "inseto") == 0)
+            printf(strcmp(alimentacao, "hematofago") == 0 ? "pulga\n" : "lagarta\n");
+        else
+            printf(strcmp(alimentacao, "hematofago") == 0 ? "sanguessuga\n" : "minhoca\n");
     }
-    
-    char d = a[0];
-    char e = b[0];
-    char f = c[2];
-    
-    switch(d){
-        case 'v':
-            switch(e){
-                case 'a':
-                    switch(f){
-                        case 'r':
-                            printf("aguia\n");
-                            break;
-                        case 'i':
-                            printf("pomba\n");
-                            break;
-                    }
-                    break;
-                case 'm':
-                    switch(f){
-                        case 'i':
-                            printf("homem\n");
-                            break;
-                        case 'r':
-                            printf("vaca\n");
-                            break;
-                    }
-                    break;
-            }
-            break;
-        case 'i':
-            switch(e){
-                case 'i':
-                    switch(f){
-                        case 'm':
-                            printf("pulga\n");
-                            break;
-                        case 'r':
-                            printf("lagarta\n");
-                            break;
-                    }
-                    break;
-                case 'a':
-                    switch(f){
-                        case 'm':
-                            printf("sanguessuga\n");
-                            break;
-                        case 'i':
-                            printf("minhoca\n");
-                            break;
-                    }
-                    break;
-            }
-            break;
-            
-    }
-    
-    
+
     return 0;
 }

@@ -9,12 +9,12 @@ By Renato Freitas
  
 int main() {
     
-    float x, y, a ,b, resultado;
+    double x, y, a, b, resultado;
     
-    scanf("%f %f %f %f",&x ,&y,&a ,&b);
+    scanf("%lf %lf %lf %lf", &x, &y, &a, &b);
     
     resultado = sqrt((a-x)*(a-x)+(b-y)*(b-y));
     
-    printf("%.4f\n", resultado);
+    printf("%.4lf\n", resultado);
     return 0;
 }

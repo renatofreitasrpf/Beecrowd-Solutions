@@ -9,13 +9,13 @@ By Renato Freitas
 int main() {
     
     int a,b;
-    float valor;
+    double valor;
     
     scanf("%d %d", &a, &b);
 
     valor = a*b/12.0;
         
-    printf("%.3f\n", valor);
+    printf("%.3lf\n", valor);
     
     return 0;
 }

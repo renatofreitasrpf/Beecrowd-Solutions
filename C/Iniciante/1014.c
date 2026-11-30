@@ -9,10 +9,10 @@ By Renato Freitas
 int main() {
     
     int a;
-    float b;
+    double b;
     
-    scanf("%d %f",&a ,&b);
+    scanf("%d %lf", &a, &b);
     
-    printf("%.3f km/l\n", a/b);
+    printf("%.3lf km/l\n", a/b);
     return 0;
 }

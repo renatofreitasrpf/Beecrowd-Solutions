@@ -7,35 +7,29 @@ By Renato Freitas
 #include <stdio.h>
  
 int main() {
- 
-    int a[3], b[3], i ,d;
-    
-    for(i = 0; i < 3; i++){
+    int a[3], b[3];
+
+    for (int i = 0; i < 3; i++) {
         scanf("%d", &a[i]);
         b[i] = a[i];
     }
-    
-    //bubble sort
-    for(d = 0; d < 2; d++){
-        for(i = 0; i < 2; i++){
-            if(a[i] < a[i+1]){
-                
-            } else{
+
+    for (int i = 0; i < 2; i++) {
+        for (int j = i + 1; j < 3; j++) {
+            if (a[i] > a[j]) {
                 int aux = a[i];
-                a[i] = a[i+1];
-                a[i+1] = aux;
+                a[i] = a[j];
+                a[j] = aux;
             }
         }
     }
-    
-    for(i = 0; i < 3; i++){
-        printf("%d\n",a[i]);
-    }
-    
+
+    for (int i = 0; i < 3; i++)
+        printf("%d\n", a[i]);
+
     printf("\n");
-    
-    for(i = 0; i < 3; i++){
-        printf("%d\n",b[i]);
-    }
+
+    for (int i = 0; i < 3; i++)
+        printf("%d\n", b[i]);
     return 0;
 }
