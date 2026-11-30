@@ -5,7 +5,6 @@ Problem 1557
 By Renato Freitas
 **********/
 #include <stdio.h>
-#include <math.h>
 
 int main() {
     int n;
@@ -13,10 +12,15 @@ int main() {
 
     do {
         int cont = 1, aux = 1, k = 1;
-        scanf("%d", &n);
+        if (scanf("%d", &n) != 1) {
+            break;
+        }
         if (n == 0) break;
 
-        verif = pow(2, n*2 - 2);
+        verif = 1;
+        for (i = 0; i < n * 2 - 2; i++) {
+            verif *= 2;
+        }
         while (verif > 9) {
             verif = verif/10;
             k++;

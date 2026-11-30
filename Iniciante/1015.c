@@ -13,7 +13,7 @@ int main() {
     
     scanf("%f %f %f %f",&x ,&y,&a ,&b);
     
-    resultado = sqrt(pow((a-x),2)+pow((b-y),2));
+    resultado = sqrt((a-x)*(a-x)+(b-y)*(b-y));
     
     printf("%.4f\n", resultado);
     return 0;

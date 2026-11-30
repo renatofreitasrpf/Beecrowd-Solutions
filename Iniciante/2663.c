@@ -5,10 +5,17 @@ Problem 2663
 By Renato Freitas
 **********/
 #include <stdio.h>
+#include <stdlib.h>
+
+static int comparar(const void *a, const void *b) {
+    int valorA = *(const int *)a;
+    int valorB = *(const int *)b;
+    return (valorA < valorB) - (valorA > valorB);
+}
  
 int main() {
  
-    int a, k, soma = 0, i, j, aux;
+    int a, k, soma = 0, i, j;
     
     scanf("%d %d", &a, &k);
     
@@ -20,14 +27,11 @@ int main() {
             scanf("%d", &p[i]);
         }
         
-        for(i = 0; i < a; i++){
-            for(j = 0; j < a-1; j++){
-                if(p[j] < p[j+1]){
-                    aux = p[j];
-                    p[j] = p[j+1];
-                    p[j+1] = aux;
-                }
-            }
+        qsort(p, a, sizeof(p[0]), comparar);
+        for (i = 0, j = a - 1; i < j; i++, j--) {
+            int aux = p[i];
+            p[i] = p[j];
+            p[j] = aux;
         }
         
         for (i = 0; i < k; i++){

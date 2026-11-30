@@ -17,9 +17,12 @@ int main() {
             int x, j, sum = 0;
             scanf("%d", &x);
 
-            for(j = 1; j < x; j++){
+            for(j = 1; j <= x / j; j++){
                 if(x%j == 0){
                     sum += j;
+                    if (j != 1 && j != x / j) {
+                        sum += x / j;
+                    }
                 }
             }
             if(sum == x){
