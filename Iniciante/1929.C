@@ -5,18 +5,26 @@ Problem 1929
 By Renato Freitas
 **********/
 #include <stdio.h>
- 
+
+static int formaTriangulo(int a, int b, int c) {
+    return a + b > c && a + c > b && b + c > a;
+}
+
 int main() {
- 
     int a, b, c, d;
-    
-    scanf("%d %d %d %d", &a, &b, &c, &d);
-    
-    if((a+b>c && a+c>b && b+c>a) || (a+b>d && a+d>b && b+d>a) || (a+c>d && a+d>c && c+d>a) || (b+c>d && b+d>c && c+d>b)){
+
+    if (scanf("%d %d %d %d", &a, &b, &c, &d) != 4) {
+        return 0;
+    }
+
+    if (formaTriangulo(a, b, c) ||
+        formaTriangulo(a, b, d) ||
+        formaTriangulo(a, c, d) ||
+        formaTriangulo(b, c, d)) {
         printf("S\n");
     } else {
-       printf("N\n"); 
+        printf("N\n");
     }
- 
+
     return 0;
 }
