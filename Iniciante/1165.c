@@ -17,12 +17,15 @@ int main() {
             int x, j, cont = 0;
             scanf("%d", &x);
 
-            for(j = 1; j < x; j++){
-                if(x%j == 0){
-                    cont++;
+            if (x >= 2) {
+                for(j = 2; j <= x / j; j++){
+                    if(x % j == 0){
+                        cont++;
+                        break;
+                    }
                 }
             }
-            if(cont == 1 || x == 1){
+            if(x >= 2 && cont == 0){
                 printf("%d eh primo\n", x);
             } else {
                 printf("%d nao eh primo\n", x);

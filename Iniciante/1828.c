@@ -104,4 +104,3 @@ void buildResultMatrix(int resultMatrix[5][5]) {
     resultMatrix[3][0] = -1, resultMatrix[3][1] = 1, resultMatrix[3][2] = -1, resultMatrix[3][3] = 0, resultMatrix[3][4] = 1;
     resultMatrix[4][0] = 1, resultMatrix[4][1] = -1, resultMatrix[4][2] = 1, resultMatrix[4][3] = -1, resultMatrix[4][4] = 0;
 }
-}

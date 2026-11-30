@@ -4,6 +4,7 @@ Problem 2242
 By Renato Freitas
 **********/
 #include <stdio.h>
+#include <string.h>
 
 int main()
 {

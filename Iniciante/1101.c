@@ -8,29 +8,22 @@ By Renato Freitas
 
 int main() {
 
-    int m[100], n[100], i, aux, cont, soma[100];
+    int m, n, i, soma;
 
-    cont = -1;
-    do{
-        cont++;
-        scanf("%d %d", &m[cont], &n[cont]);
-    } while(m[cont] > 0 && n[cont] > 0);
-
-    for(i = 0; i < cont; i++){
-        if(m[i] > n[i]){
-            aux = m[i];
-            m[i] = n[i];
-            n[i] = aux;
+    while (scanf("%d %d", &m, &n) == 2 &&
+           m > 0 && n > 0) {
+        if (m > n) {
+            int aux = m;
+            m = n;
+            n = aux;
         }
-    }
 
-    for(i = 0; i < cont; i++){
-        soma[i] = 0;
-        for(aux = m[i]; aux <= n[i]; aux++){
-            printf("%d ", aux);
-            soma[i] = soma[i] + aux;
+        soma = 0;
+        for (i = m; i <= n; i++) {
+            printf("%d ", i);
+            soma += i;
         }
-        printf("Sum=%d\n", soma[i]);
+        printf("Sum=%d\n", soma);
     }
 
 
