@@ -8,21 +8,12 @@ By Renato Freitas
 #include <math.h>
 
 int main() {
-    int a = 1, b, c;
-    int contas;
+    int a, b, c;
 
-    while (a != 0) {
-        scanf("%d", &a);
-        if (a == 0) {
-            break;
-        } else {
-            scanf("%d %d", &b, &c);
-
-            if (a > 0 && b > 0 && c > 0 && a <= 1000 && b <= 1000 && c <= 1000) {
-                contas = sqrt(100 * a * b / c);
-                printf("%d\n", contas);
-            }
-        }
+    while (scanf("%d", &a) == 1 && a != 0) {
+        scanf("%d %d", &b, &c);
+        printf("%d\n", (int)sqrt((100.0 * a * b) / c));
     }
+
     return 0;
 }

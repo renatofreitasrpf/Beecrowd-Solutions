@@ -7,18 +7,13 @@ By Renato Freitas
 #include <stdio.h>
 
 int main() {
-
     int n;
-    int i;
-    char str[34] = "LIFE IS NOT A PROBLEM TO BE SOLVED";
+    const char phrase[] = "LIFE IS NOT A PROBLEM TO BE SOLVED";
 
-    scanf("%d", &n);
-
-    for(i = 0; i < n; i++){
-        printf("%c", str[i]);
+    if (scanf("%d", &n) != 1) {
+        return 0;
     }
-    
-    printf("\n");
-   
+
+    printf("%.*s\n", n, phrase);
     return 0;
 }

@@ -21,31 +21,27 @@
     
     int main() {
     
-        int a, k, soma = 0, i;
-        
+        int a, k;
         if (scanf("%d %d", &a, &k) != 2) {
             return 0;
         }
-        
-        if(a >= 1 && a <= 1000 && k >=1 && k <= a){
-            
-            int p[a];
-            
-            for(i = 0; i < a; i++){
-                if (scanf("%d", &p[i]) != 1) {
-                    return 0;
-                }
-            }
-            
-            qsort(p, a, sizeof(p[0]), comparar);
-            for (i = 0; i < a; i++) {
-                if (p[i] >= p[k - 1]) {
-                    soma++;
-                }
-            }
-            
-            printf("%d\n", soma);
+
+        if (a < 1 || a > 1000 || k < 1 || k > a) {
+            return 0;
         }
-        
+
+        int scores[a];
+        for (int i = 0; i < a; i++) {
+            if (scanf("%d", &scores[i]) != 1) {
+                return 0;
+            }
+        }
+
+        qsort(scores, a, sizeof(scores[0]), comparar);
+        int advancing = 0;
+        for (int i = 0; i < a && scores[i] >= scores[k - 1]; i++) {
+            advancing++;
+        }
+
+        printf("%d\n", advancing);
         return 0;
-    }

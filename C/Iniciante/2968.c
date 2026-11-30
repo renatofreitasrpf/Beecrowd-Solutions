@@ -7,22 +7,16 @@ By Renato Freitas
 #include <stdio.h>
  
 int main() {
- 
-    int v, p, aux, i;
-    
-    scanf("%d %d", &v, &p);
-    
-    if(v >= 1 && p <= 10000){
-        
-        for(i = 1; i < 10; i++){
-            aux = v*p*i*0.1 +0.9;
-            if(i == 9){
-                printf("%d\n", aux);
-            } else {
-                printf("%d ", aux);
-            }
-        }
+    int distance, percentage;
+    if (scanf("%d %d", &distance, &percentage) != 2) {
+        return 0;
     }
-    
+
+    long long total = (long long)distance * percentage;
+    for (int i = 1; i <= 9; i++) {
+        long long checkpoint = (total * i + 9) / 10;
+        printf("%lld%s", checkpoint, i == 9 ? "\n" : " ");
+    }
+
     return 0;
 }

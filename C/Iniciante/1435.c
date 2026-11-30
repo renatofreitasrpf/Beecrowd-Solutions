@@ -8,39 +8,23 @@ By Renato Freitas
 
 int main() {
     int n;
-    int a, b, c, g, h, i, j, p, q, r;
-    while (1) {
-        scanf("%d", &n);
-        int m[n][n];
-        if (n == 0) {
-            break;
-        } else {
-            j = 1, p = 0, q = 0, i = n;
-            if (n % 2 == 0) {
-                r = n / 2;
-            } else if (n % 2 == 1) {
-                r = (n / 2) + 1;
-            }
-            for (c = 1; c <= r; c++) {
-                for (a = p; a < i; a++) {
-                    for (b = q; b < i; b++) {
-                        m[a][b] = j;
-                    }
+    while (scanf("%d", &n) == 1 && n != 0) {
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < n; j++) {
+                int layer = i;
+                if (j < layer) layer = j;
+                if (n - 1 - i < layer) layer = n - 1 - i;
+                if (n - 1 - j < layer) layer = n - 1 - j;
+
+                if (j > 0) {
+                    putchar(' ');
                 }
-                j++, p++, q++, i--;
+                printf("%3d", layer + 1);
             }
-            for (g = 0; g < n; g++) {
-                for (h = 0; h < n; h++) {
-                    if (h == 0) {
-                        printf("%3d", m[g][h]);
-                    } else {
-                        printf(" %3d", m[g][h]);
-                    }
-                }
-                printf("\n");
-            }
-            printf("\n");
+            putchar('\n');
         }
+        putchar('\n');
     }
+
     return 0;
 }

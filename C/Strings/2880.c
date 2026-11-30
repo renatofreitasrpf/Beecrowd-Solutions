@@ -5,46 +5,35 @@ By Renato Freitas
 **********/
 #include <stdio.h>
 #include <string.h>
-#include <stdbool.h>
-
-unsigned short enigma(char *, char *);
 
 int main (){
+    char cipher[10500], crib[10500];
+    if (scanf("%10499s %10499s", cipher, crib) != 2) {
+        return 0;
+    }
 
-	char crib[10500];
-	char cifra[10500];
+    size_t cipherLength = strlen(cipher);
+    size_t cribLength = strlen(crib);
+    int possiblePositions = 0;
 
-	scanf("%s %s", cifra, crib);
+    if (cribLength <= cipherLength) {
+        int matches = 0;
+        for (size_t i = 0; i < cribLength; i++) {
+            matches += cipher[i] == crib[i];
+        }
 
-	printf("%hu\n", enigma(cifra, crib));
-	return 0;
+        size_t lastStart = cipherLength - cribLength;
+        for (size_t start = 0; start <= lastStart; start++) {
+            if (matches == 0) {
+                possiblePositions++;
+            }
+            if (start < lastStart) {
+                matches -= cipher[start] == crib[0];
+                matches += cipher[start + cribLength] == crib[cribLength - 1];
+            }
+        }
+    }
 
-}
-
-unsigned short enigma(char *cifra, char *crib){
-
-	size_t i, j, k;
-	size_t limite;
-	size_t cifraLen = strlen(cifra);
-	size_t cribLen = strlen(crib);
-	unsigned short qtsPosicoesPossiveis;
-
-	qtsPosicoesPossiveis = 0;
-	if (cribLen > cifraLen)
-		return 0;
-
-	limite = cifraLen - cribLen;
-	for (k = 0; k <= limite; k++){
-		bool igualdades = false;
-		for (i = k, j = 0; j < cribLen; i++, j++){
-			if (cifra[i] == crib[j]){
-				igualdades = true;
-				break;
-			}
-		}
-		if (!igualdades)
-			qtsPosicoesPossiveis++;
-	}
-	return qtsPosicoesPossiveis;
-
+    printf("%d\n", possiblePositions);
+    return 0;
 }

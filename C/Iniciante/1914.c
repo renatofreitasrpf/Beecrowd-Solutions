@@ -7,33 +7,23 @@ By Renato Freitas
 #include <stdio.h>
 
 int main() {
-
     int n;
-    int i;
-    int n1, n2, sum;
-    char str1[50], esc1[10], str2[50], esc2[10];
+    if (scanf("%d", &n) != 1) {
+        return 0;
+    }
 
-    scanf("%d", &n);
-
-    for (i = 0; i < n; i++) {
-        scanf("%s %s %s %s", str1, esc1, str2, esc2);
-        scanf("%d %d", &n1, &n2);
-        sum = n1 + n2;
-
-        if (esc1[0] == 'P') {
-            if (sum % 2 == 0) {
-                printf("%s\n", str1);
-            } else {
-                printf("%s\n", str2);
-            }
-        } else {
-            if (sum % 2 == 0) {
-                printf("%s\n", str2);
-            } else {
-                printf("%s\n", str1);
-            }
+    for (int i = 0; i < n; i++) {
+        char firstName[50], firstChoice[10], secondName[50], secondChoice[10];
+        int firstNumber, secondNumber;
+        if (scanf("%49s %9s %49s %9s", firstName, firstChoice,
+                  secondName, secondChoice) != 4 ||
+            scanf("%d %d", &firstNumber, &secondNumber) != 2) {
+            return 0;
         }
 
+        int sum = firstNumber + secondNumber;
+        int firstWins = (firstChoice[0] == 'P') == (sum % 2 == 0);
+        printf("%s\n", firstWins ? firstName : secondName);
     }
 
     return 0;

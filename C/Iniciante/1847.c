@@ -13,19 +13,22 @@ int main() {
         return 0;
     }
 
-    int primeiraVariacao = b - a;
-    int segundaVariacao = c - b;
-
-    if ((primeiraVariacao > 0 &&
-         (segundaVariacao <= 0 || primeiraVariacao > segundaVariacao)) ||
-        (primeiraVariacao < 0 &&
-         segundaVariacao < 0 &&
-         segundaVariacao <= primeiraVariacao) ||
-        (primeiraVariacao == 0 && segundaVariacao < 0) ||
-        (primeiraVariacao == 0 && segundaVariacao == 0)) {
-        printf(":(\n");
-    } else {
+    if (b > a) {
+        if (c > b) {
+            printf(":(\n");
+        } else {
+            printf(":)\n");
+        }
+    } else if (b < a) {
+        if (c < b && b - c < a - b) {
+            printf(":)\n");
+        } else {
+            printf(":(\n");
+        }
+    } else if (c <= b) {
         printf(":)\n");
+    } else {
+        printf(":(\n");
     }
 
     return 0;

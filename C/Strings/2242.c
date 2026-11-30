@@ -4,31 +4,30 @@ Problem 2242
 By Renato Freitas
 **********/
 #include <stdio.h>
-#include <string.h>
 
 int main()
 {
-    int i, j=0, lnth;
-    char x[60], y[60];
-    scanf("%s", x);
-    for(i=0; x[i]; i++)
-    {
-        if(x[i]=='a' || x[i]=='e' || x[i]=='i' || x[i]=='o' || x[i]=='u')
-        {
-            y[j] = x[i];
-            j++;
+    char word[60], vowels[60];
+    int vowelCount = 0;
+
+    if (scanf("%59s", word) != 1) {
+        return 0;
+    }
+
+    for (int i = 0; word[i] != '\0'; i++) {
+        if (word[i] == 'a' || word[i] == 'e' || word[i] == 'i' ||
+            word[i] == 'o' || word[i] == 'u') {
+            vowels[vowelCount++] = word[i];
         }
     }
-    y[j] = '\0';
-    lnth = strlen(y);
-    for(i=0, j=lnth-1; i < lnth; i++, j--)
-    {
-        if(y[i] != y[j])
-        {
-            printf("N\n");
+
+    for (int i = 0, j = vowelCount - 1; i < j; i++, j--) {
+        if (vowels[i] != vowels[j]) {
+            puts("N");
             return 0;
         }
     }
-    printf("S\n");
+
+    puts("S");
     return 0;
 }

@@ -8,39 +8,29 @@ By Renato Freitas
 
 int main() {
     int n;
-    int i, j, verif;
 
-    do {
-        int cont = 1, aux = 1, k = 1;
-        if (scanf("%d", &n) != 1) {
-            break;
-        }
-        if (n == 0) break;
+    while (scanf("%d", &n) == 1 && n != 0) {
+        long long largest = 1;
+        long long rowStart = 1;
+        int width = 1;
 
-        verif = 1;
-        for (i = 0; i < n * 2 - 2; i++) {
-            verif *= 2;
+        for (int i = 1; i < 2 * n - 1; i++) {
+            largest *= 2;
         }
-        while (verif > 9) {
-            verif = verif/10;
-            k++;
+        for (long long value = largest; value >= 10; value /= 10) {
+            width++;
         }
 
-        for (i = 0; i < n; i++) {
-            aux = cont;
-            for (j = 0; j < n; ++j) {
-                if (j == n - 1) {
-                    printf("%*d\n",k ,cont);
-                } else {
-                    printf("%*d ",k , cont);
-                }
-                cont = cont * 2;
+        for (int i = 0; i < n; i++) {
+            long long value = rowStart;
+            for (int j = 0; j < n; j++) {
+                printf("%*lld%s", width, value, j == n - 1 ? "\n" : " ");
+                value *= 2;
             }
-            cont = aux * 2;
+            rowStart *= 2;
         }
-        printf("\n");
-
-    } while (n != 0);
+        putchar('\n');
+    }
 
     return 0;
 }

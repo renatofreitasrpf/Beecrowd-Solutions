@@ -21,20 +21,10 @@ int main() {
             printf("%d\n", sum);
             sum = 0;
             cont++;
-        } else if(strcmp(str, "--*") == 0) {
-            sum += 1;
-        } else if(strcmp(str, "-*-") == 0) {
-            sum += 2;
-        } else if(strcmp(str, "*--") == 0) {
-            sum += 4;
-        } else if(strcmp(str, "-**") == 0){
-            sum += 3;
-        } else if(strcmp(str, "**-") == 0){
-            sum += 6;
-        } else if(strcmp(str, "*-*") == 0){
-            sum += 5;
-        } else if(strcmp(str, "***") == 0){
-            sum += 7;
+        } else {
+            sum += (str[0] == '*' ? 4 : 0)
+                 + (str[1] == '*' ? 2 : 0)
+                 + (str[2] == '*' ? 1 : 0);
         }
     }
 

@@ -7,26 +7,24 @@ By Renato Freitas
 #include <stdio.h>
 
 int main() {
-    int a, b, q, r;
+    long long a, b, q, r;
 
-    scanf("%d %d", &a, &b);
-
-    if (a >= 0) {
-        q = a / b;
-        r = a % b;
-    } else {
-        int e = b;
-        if (b < 0) {
-            e = b * -1;
-        }
-        for (r = 0; r < e; r++) {
-            if ((a - r) % b == 0) {
-                break;
-            }
-        }
-        q = (a-r) / b;
+    if (scanf("%lld %lld", &a, &b) != 2) {
+        return 0;
     }
 
-    printf("%d %d\n", q, r);
+    q = a / b;
+    r = a % b;
+    if (r < 0) {
+        if (b > 0) {
+            r += b;
+            q--;
+        } else {
+            r -= b;
+            q++;
+        }
+    }
+
+    printf("%lld %lld\n", q, r);
     return 0;
 }

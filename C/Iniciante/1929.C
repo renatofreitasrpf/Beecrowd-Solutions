@@ -5,18 +5,22 @@ Problem 1929
 By Renato Freitas
 **********/
 #include <stdio.h>
- 
-int main() {
- 
+
+static int formsTriangle(int a, int b, int c) {
+    return a + b > c && a + c > b && b + c > a;
+}
+
+int main(void) {
     int a, b, c, d;
-    
-    scanf("%d %d %d %d", &a, &b, &c, &d);
-    
-    if((a+b>c && a+c>b && b+c>a) || (a+b>d && a+d>b && b+d>a) || (a+c>d && a+d>c && c+d>a) || (b+c>d && b+d>c && c+d>b)){
-        printf("S\n");
-    } else {
-       printf("N\n"); 
+    if (scanf("%d %d %d %d", &a, &b, &c, &d) != 4) {
+        return 0;
     }
- 
+
+    int possible = formsTriangle(a, b, c) ||
+                   formsTriangle(a, b, d) ||
+                   formsTriangle(a, c, d) ||
+                   formsTriangle(b, c, d);
+    printf("%c\n", possible ? 'S' : 'N');
+
     return 0;
 }

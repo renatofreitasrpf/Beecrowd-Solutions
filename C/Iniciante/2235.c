@@ -6,16 +6,14 @@ By Renato Freitas
 **********/
 #include <stdio.h>
 
-int main()
-{
+int main(void) {
     int a, b, c;
-    scanf("%d%d%d", &a, &b, &c);
-    if(a-b == 0) printf("S\n");
-    else if(a-c == 0) printf("S\n");
-    else if(b-c == 0) printf("S\n");
-    else if((a+b)-c == 0) printf("S\n");
-    else if((b+c)-a == 0) printf("S\n");
-    else if((a+c)-b == 0) printf("S\n");
-    else printf("N\n");
+    if (scanf("%d %d %d", &a, &b, &c) != 3) {
+        return 0;
+    }
+
+    int possible = a == b || a == c || b == c ||
+                   a + b == c || a + c == b || b + c == a;
+    printf("%c\n", possible ? 'S' : 'N');
     return 0;
 }

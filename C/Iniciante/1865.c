@@ -10,14 +10,17 @@ By Renato Freitas
 int main() {
 
     int n;
-    int i, aux;
-    char str[100];
+    char name[100];
 
-    scanf("%d", &n);
-    for(i = 0; i < n; i++){
-        scanf("%s", str);
-        scanf("%d", &aux);
-        if(strcmp(str,"Thor") == 0){
+    if (scanf("%d", &n) != 1) {
+        return 0;
+    }
+
+    for (int i = 0; i < n; i++) {
+        if (scanf("%99s %*d", name) != 1) {
+            return 0;
+        }
+        if (strcmp(name, "Thor") == 0) {
             printf("Y\n");
         } else {
             printf("N\n");

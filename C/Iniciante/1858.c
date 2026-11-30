@@ -9,20 +9,24 @@ By Renato Freitas
 int main() {
 
     int n;
-    int i, j, num = 1;
-
-    scanf("%d", &n);
-
-    int t[n];
-    for (i = 1; i <= n; i++) {
-        scanf("%d", &t[i]);
-        if (t[i] < t[num]) {
-            num = i;
-        }
-
+    if (scanf("%d", &n) != 1) {
+        return 0;
     }
 
-    printf("%d\n", num);
+    int minimum = 0;
+    int position = 1;
+    for (int i = 1; i <= n; i++) {
+        int duration;
+        if (scanf("%d", &duration) != 1) {
+            return 0;
+        }
+        if (i == 1 || duration < minimum) {
+            minimum = duration;
+            position = i;
+        }
+    }
+
+    printf("%d\n", position);
 
     return 0;
 }

@@ -7,37 +7,27 @@ By Renato Freitas
 #include <stdio.h>
  
 int main() {
- 
-    int a, i;
-    int soma = 0;
-    int cont = 0;
-    
-    scanf("%d", &a);
-    
-    if(a >= 2 && a <= 10000){
-        int b[a];
-        for(i = 0; i < a; i++){
-            scanf("%d", &b[i]);
-            soma = soma + b[i];
-            if(soma > 100000){
-                return 0;
-            }
-        }
-        
-        for(i = 1; i < a; i++){
-            if(b[0] < b[i]){
-                cont++;
-            }
-        }   
-        
-        if(cont == 0){
-            printf("S\n");
-        } else{
-            printf("N\n");
-        }
-        
-        
+    int candidates;
+    if (scanf("%d", &candidates) != 1) {
+        return 0;
     }
-    
+
+    int firstVotes = 0;
+    int largestOpponent = -1;
+    for (int i = 0; i < candidates; i++) {
+        int votes;
+        if (scanf("%d", &votes) != 1) {
+            return 0;
+        }
+        if (i == 0) {
+            firstVotes = votes;
+        } else{
+            if (votes > largestOpponent) {
+                largestOpponent = votes;
+            }
+        }
+    }
+
+    puts(firstVotes >= largestOpponent ? "S" : "N");
     return 0;
 }
