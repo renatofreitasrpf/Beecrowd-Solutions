@@ -1,3 +1,9 @@
+/*********
+Problem 1929
+    Triângulo
+    Verifique se tres dentre quatro varetas podem formar um triangulo.
+By Renato Freitas
+**********/
 #include <stdio.h>
  
 int main() {
